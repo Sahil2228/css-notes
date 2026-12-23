@@ -1,0 +1,19 @@
+/* Main Topic (# Heading 1) - Bright Rose Red */
+.cm-header-1, .markdown-rendered h1 {
+    color: #ff5572 !important;
+}
+
+/* Subtopic (## Heading 2) - Bright Gold */
+.cm-header-2, .markdown-rendered h2 {
+    color: #ffcb6b !important;
+}
+
+/* Smaller Subtopic (### Heading 3) - Bright Aqua */
+.cm-header-3, .markdown-rendered h3 {
+    color: #4dd0e1 !important;
+}
+
+/* Minor Point (#### Heading 4) - Lime Green */
+.cm-header-4, .markdown-rendered h4 {
+    color: #a3e635 !important;
+}

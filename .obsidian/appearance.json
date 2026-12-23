@@ -1,0 +1,22 @@
+{
+  "showRibbon": false,
+  "accentColor": "#4d01fe",
+  "enabledCssSnippets": [
+    "callout-style-manager",
+    "colored-headings",
+    "graph-styler-aurora",
+    "graph-styler-candy",
+    "graph-styler-catppuccin",
+    "graph-styler-cyber",
+    "graph-styler-dracula",
+    "graph-styler-forest",
+    "graph-styler-galaxy",
+    "graph-styler-gold",
+    "graph-styler-mono",
+    "graph-styler-neon",
+    "graph-styler-nord",
+    "graph-styler-ocean",
+    "graph-styler-sunset",
+    "graph-styler-vapor"
+  ]
+}

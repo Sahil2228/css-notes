@@ -757,6 +757,83 @@ margin: 10px 20px 30px 40px;
 }
 ```
 
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="./style.css"> -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1>heading1</h1>
+    <p>Lorem ipsum dolor sit amet consectetur.</p>  
+    <span>span tag</span>  
+</body>
+</html>
+```
+
+```css
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    height: 200px;
+    width: 150;
+    box-sizing: border-box;
+    border: 1px solid black;
+    padding: 5px;
+}
+span{
+    border: 2px solid black
+    ;
+}
+```
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        div{
+            height: 200px;
+            width: 200px;
+            border: 1px solid black ;
+            padding: 10px;
+        }
+
+        #box1{
+            background-color: rgb(255 0 0);
+            /* box-sizing: border-box; */
+        }
+
+        #box2{
+             background-color: rgb(229, 245, 11);
+            /* box-sizing: border-box; */
+        } 
+    </style>
+</head>
+<body>
+
+     <div id="box1">Box1</div>
+      <div id="box2">Box2</div>
+    
+</body>
+</html>
+```
 ---
 
 ## 5. `display` Property

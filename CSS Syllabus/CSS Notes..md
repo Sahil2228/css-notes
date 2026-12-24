@@ -866,6 +866,46 @@ The `display` property defines how an element is rendered in the webpage layout 
 #### Difference between visibility : hidden and display : none (important )
 - Both the properties are used for disapearing the HTML element from the webpage
 - But the difference between visibility : hidden and display : none is that visibility : hidden will reserve the space but display : none will not reserve the space.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            display: inline;
+            height: 100px;
+            width: 200px;
+        }
+        span{
+            display: block;
+            height: 200px;
+            width: 300px;
+        }
+        p{
+            display: inline-block;
+            height: 150px;
+        }
+        h4{
+            display: none;
+            visibility: hidden;
+        }
+    </style>
+</head>
+<body>
+    <h1>heading1</h1>
+    <span>span tag</span>
+    <p>Lorem ipsum dolor sit amet consectetur.</p>
+    <h2>heading2</h2>
+    <h3>heading3</h3>
+    <h4>heading4</h4>
+    <h5>heading5</h5>
+</body>
+</html>
+```
 ---
 
 ## 6. Flexbox (`display: flex`) *(Important)*

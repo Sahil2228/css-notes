@@ -738,6 +738,12 @@ margin: 10px 20px 30px 40px;
 ## 4. Universal Reset & `box-sizing` *(Important)*
 
 > **Important Question: Why do we target the Universal Selector (`*`) with `margin: 0; padding: 0; box-sizing: border-box;`?**
+(
+- browser has a default behavior of providing the default margin & padding so for removing the default margin & padding we should  provide margin:0 and padding : 0.
+- Box sizing is a property which takes 2 values 1. content-box(default value), 2. border-box.
+- If the value is content box then border thickness and padding will get added to the height and width.
+- If the value is border-box then border thickness and padding will not get added to the height and width
+)
 > * Every browser applies default `margin` and `padding` to HTML elements. Setting `margin: 0;` and `padding: 0;` inside `* { ... }` removes those browser defaults so layouts start cleanly.
 > * **`box-sizing`** accepts two values:
 >   1. **`content-box` *(Default)*:** Adds `padding` and `border` thickness *on top of* the element's specified `width` and `height`, increasing its total rendered size.

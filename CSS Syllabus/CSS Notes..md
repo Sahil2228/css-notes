@@ -855,6 +855,18 @@ The `display` property defines how an element is rendered in the webpage layout 
 > **Note:** When designing modern applications and hiding/removing elements from the layout dynamically, `display: none` is standard.
 
 ---
+### Display property notes by mam 
+- It defines how the HTML element will be displayed in the webpage and it takes 6 values:
+	1. inline.
+	2. inline-block
+	3. block.
+	4. flex.
+	5. grid.
+	6. none.
+#### Difference between visibility : hidden and display : none (important )
+- Both the properties are used for disapearing the HTML element from the webpage
+- But the difference between visibility : hidden and display : none is that visibility : hidden will reserve the space but display : none will not reserve the space.
+---
 
 ## 6. Flexbox (`display: flex`) *(Important)*
 * `display: flex` arranges child elements in a **row** or **column** direction inside a parent container.

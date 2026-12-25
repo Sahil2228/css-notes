@@ -954,6 +954,29 @@ Aligns flex items along the **main axis** inside the parent container:
 * Sets custom spacing between flex items without needing margins:
   * Gives a **column/horizontal gap** between items when `flex-direction: row`.
   * Gives a **row/vertical gap** between items when `flex-direction: column`.
+---
+# Display: Flex - MAM NOTES
+- It is used for arranging the HTML Element in one direction i.e row or column.
+- By default it will arrange the HTML Element in row direction.
+- Every flex properties must be passed to the parent element including display : flex.
+
+## Flex-Direction.
+- It defines the direction of the Flex and it takes multiple values like :
+	1. row (default).
+	2. row-reverse.
+	3. column.
+	4. column-reverse.
+---
+## Gap
+- its is a property which is used for providing customized gap between the HTML Elements.
+---
+## align item
+- 
+
+
+
+---
+
 # CSS Grid, Positions, Transforms & Animations
 
 ---

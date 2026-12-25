@@ -970,10 +970,38 @@ Aligns flex items along the **main axis** inside the parent container:
 ## Gap
 - its is a property which is used for providing customized gap between the HTML Elements.
 ---
-## align item
-- 
+## Align Item
+- It is used for arranging the HTML Element in opposite direction i.e if the flex- direction is a row then it will arrange in a vertical direction.
+- If the flex - direction is a column then align items will arrange the HTML Element in horizontal direction.
+- It takes 3 values:-
+	 1. start (default value)
+	 2. center
+	 3. end
 
+```
+flex-direction: row                 flex-direction: column
+(align-items = Vertical)            (align-items = Horizontal)
 
+┌──────────────┐                    ┌────┬────┬────┐
+│ [ ][ ][ ]    │ ◀─ start           │[  ]│    │    │
+│              │                    │[  ]│[  ]│    │
+│ [ ][ ][ ]    │ ◀─ center          │    │[  ]│[  ]│
+│              │                    │    │    │[  ]│
+│ [ ][ ][ ]    │ ◀─ end             └────┴────┴────┘
+└──────────────┘                    start center end
+```
+
+## Justify content 
+- It is used for arranging the HTML Element within parent Container but in same direction.
+- If the flex direction is a row then justify content will arrange the HTML Element in horizontal direction
+- If the flex- direction is a column then justify content will arrange the HTML Element in vertical direction.
+- It takes 6 values:- 
+	1. start (default values)
+	2. center
+	3. end
+	4. space-between
+	5. space-around
+	6. space-evenly
 
 ---
 

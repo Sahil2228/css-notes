@@ -180,6 +180,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
       "obsidian42-brat:BRAT": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "omnisearch:Omnisearch": false,
@@ -194,6 +195,8 @@
   },
   "active": "41588b134841467b",
   "lastOpenFiles": [
+    "banner.svg",
+    "README.md",
     "CSS Syllabus/CSS Notes..md",
     "CSS Syllabus/Introduction.md",
     "Introduction.md",
